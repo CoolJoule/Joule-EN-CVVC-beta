@@ -1,5 +1,5 @@
 # Joule English X-SAMPA CVVC β
-[Download](https://github.com/CoolJoule/Joule-EN-CVVC-beta/releases/download/2025.05.02/Joule-EN-CVVC-beta.zip) | [Mirror](https://drive.google.com/file/d/1ClH1XZkWUf3iFehahYcTRWYfiyJe-TB3/view?usp=sharing)
+[Download](https://github.com/CoolJoule/Joule-EN-CVVC-beta/releases/download/2026.12.17/Joule-EN-CVVC-beta.zip) | [Mirror](https://drive.google.com/file/d/1ClH1XZkWUf3iFehahYcTRWYfiyJe-TB3/view?usp=drive_link)
 ## Usage Notes
 * This voicebank was designed to work with the `EN X-SAMPA` phonemizer for **[OpenUtau](https://www.openutau.com/)**, but remains compatible with Classic UTAU.<br>
 * For general information about phonemes, please see below, or check out **[Salem's English CVVC](https://wastelandutau.neocities.org/en/overview)** documentation for additional info.<br>
